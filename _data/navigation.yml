@@ -1,23 +1,15 @@
-# main links links
 main:
+  - title: "Research"
+    url: /#research
   - title: "Publications"
     url: /#publications
-    
-  - title: "News"
-    url: /#news
-
-  - title: "Projects"
-    url: /#projects
-
+  - title: "Highlights"
+    url: /#research-highlights
   - title: "People"
     url: /#people
-
-  - title: "Talks"
-    url: /#talks    
-
+  - title: "News"
+    url: /#news
   - title: "Teaching"
-    url: /#teaching    
-    
-# - title: "Portfolio"
-#    url: /portfolio/
-        
+    url: /#teaching
+  - title: "Join Us"
+    url: /#join-us
