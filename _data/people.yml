@@ -15,7 +15,7 @@ groups:
     members:
       - name: "Pengxiang Su"
         photo: "spx.jpg"
-        research: "Building function classification & macro-mirco human mobbility pattern"
+        research: "Building function classification & human mobility patterns across macro and micro scales"
       - name: "Chenghu He"
         photo: "hch.jpg?v=2"
         research: "Sidewalk mapping"
@@ -28,7 +28,7 @@ groups:
         research: "Public transit accessibility analysis"
       - name: "Heng Xu"
         photo: "xh.jpg"
-        research: "Vision language navigation in urban"
+        research: "Vision-and-language navigation in urban environments"
       - name: "Zheng Tan"
         photo: "tz.jpg"
         research: "Spatio-temporal AI for urban studies"
@@ -40,7 +40,7 @@ groups:
         photo: "cjm.jpg"
         research: "Urban perception & GeoAI"
 
-  - title: "Master students"
+  - title: "Master's students"
     members:
       - name: "Zehan Lin"
         photo: "lzh.jpg"
@@ -53,9 +53,9 @@ groups:
         research: "Urban heat island"
       - name: "Yaoyun Zhang"
         photo: "zyy.jpg"
-        research: "Embody navigation"
+        research: "Embodied navigation"
   
-  - title: "Undergraduate"
+  - title: "Undergraduate students"
     members:
       - name: "Erica Paschke"
         photo: "ep.jpg"
