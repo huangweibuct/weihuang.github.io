@@ -18,8 +18,37 @@
       <span class="scholar-pub__meta">
         {% if p.corresponding %}{{ p.authors | replace: "W Huang", "<strong>W Huang*</strong>" | replace: "Huang, W.", "<strong>Huang, W.*</strong>" }}{% else %}{{ p.authors }}{% endif %} ({{ p.year }}).
       </span>
-      {% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>.{% else %}{{ p.title }}.{% endif %}
-      <em class="scholar-pub__venue">{{ p.venue }}</em>
+      {% assign paper_url = p.url %}
+      {% assign venue = p.venue %}
+      {% assign normalized_title = p.title | downcase | strip %}
+      {% case normalized_title %}
+        {% when "buildingsense: a new multimodal building function classification dataset" %}
+          {% assign paper_url = "https://essd.copernicus.org/articles/18/2609/2026/essd-18-2609-2026.html" %}
+          {% assign venue = "Earth System Science Data, 18(4), 2609–2634" %}
+        {% when "semob: semantic synthesis for dynamic urban mobility prediction" %}
+          {% assign paper_url = "https://aclanthology.org/2025.emnlp-main.775/" %}
+          {% assign venue = "Proceedings of EMNLP 2025, 15346–15366" %}
+        {% when "a webgis-based digital twin platform for intelligent operation and maintenance of rail transit infrastructure" %}
+          {% assign paper_url = "https://www.sciencedirect.com/science/article/pii/S0957417425027964" %}
+        {% when "a spatiotemporal adaptive local search method for tracking congestion propagation in dynamic networks" %}
+          {% assign paper_url = "https://doi.org/10.1080/15481603.2025.2602215" %}
+        {% when "spatiotemporal dynamics of violence in social unrest events based on geo-social media data" %}
+          {% assign paper_url = "https://doi.org/10.1177/23998083251344354" %}
+        {% when "revealing dynamic spatial structures of urban mobility networks and the underlying evolutionary patterns" %}
+          {% assign paper_url = "https://www.mdpi.com/2220-9964/11/4/237" %}
+        {% when "a flexible framework for measuring accessibility with destination bundling" %}
+          {% assign paper_url = "https://www.sciencedirect.com/science/article/abs/pii/S0966692321000028" %}
+        {% when "images and deep learning in human and urban infrastructure interactions pertinent to sustainable urban studies: review and perspective" %}
+          {% assign paper_url = "https://www.sciencedirect.com/science/article/pii/S1569843224007106" %}
+      {% endcase %}
+      {% if normalized_title contains "wheelchair accessibility to public facilities via transits" %}
+        {% assign paper_url = "https://doi.org/10.1016/j.compenvurbsys.2025.102331" %}
+      {% endif %}
+      {% if paper_url contains "citation_for_view=_Xdi93IAAAAJ:q3oQSFYPqjQC" %}
+        {% assign paper_url = nil %}
+      {% endif %}
+      {% if paper_url %}<a href="{{ paper_url }}" target="_blank" rel="noopener">{{ p.title }}</a>.{% else %}{{ p.title }}.{% endif %}
+      <em class="scholar-pub__venue">{{ venue }}</em>
     </li>
     {% endif %}
   {% endfor %}
