@@ -161,3 +161,10 @@
     color: $text-color;
   }
 }
+
+@media (max-width: 600px) {
+  .projects-grid { grid-template-columns: minmax(0, 1fr); }
+  .project-card { min-width: 0; }
+  .project-card__media img { height: auto; max-height: 240px; }
+  .scholar-pubs { overflow-wrap: anywhere; }
+}
